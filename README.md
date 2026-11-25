@@ -2,7 +2,7 @@
 
 Shared business and data-access layer of **The Golden Book**, a platform for selling new and antique books. Every application in the suite (the [REST API](https://github.com/jorgeoleaa/thegoldenbook-rest-api), the [server-rendered web store](https://github.com/jorgeoleaa/thegoldenbook-web) and the [desktop back-office](https://github.com/jorgeoleaa/thegoldenbook-desktop)) depends on this library, so the domain rules live in one place.
 
-> **Status:** the data-access layer is being migrated from plain JDBC to Hibernate on this branch.
+> **Status:** the data-access layer is built on plain JDBC. An early migration to Hibernate has been started on this branch.
 
 ## Highlights
 
@@ -27,7 +27,7 @@ com.thegoldenbook
 
 ## Tech stack
 
-Java · JDBC · Hibernate · c3p0 · MySQL · Jasypt · Apache Commons (Email, Validator, Lang) · Log4j 2 · JUnit 5 · Maven
+Java · JDBC · c3p0 · MySQL · Jasypt · Apache Commons (Email, Validator, Lang) · Log4j 2 · JUnit 5 · Maven
 
 ## Using it
 
