@@ -115,7 +115,7 @@ public class UserServiceTest {
 
 	public void testUpdatePassword() throws Exception{
 		logger.traceEntry("Testing updatePassword...");
-		String password = "Escairon718";
+		String password = "CHANGE_ME";
 		Long id = 12L;
 		if (userService.updatePassword(password, id)) {
 		    logger.info("Your password has been successfully updated");
