@@ -130,7 +130,7 @@ public class UserServiceTest {
 
 		logger.trace("Testing authentication with correct username and password...");
 
-		User user = userService.authenticate("jorgeoleacasanova@gmail.com", "Escairon718", "en_US");
+		User user = userService.authenticate("jorgeoleacasanova@gmail.com", "CHANGE_ME", "en_US");
 
 		if (user != null) {
 		    logger.trace("Authentication successful. All good!");
